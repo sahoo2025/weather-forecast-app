@@ -17,7 +17,7 @@ The application uses mock weather data to simulate real-time weather information
 -----------------------------
 
 🌐 Live Demo
-🔗 Live Website:
+🔗 Live Website: https://sahoo2025.github.io/weather-forecast-app/
 
 -----------------------------
 
